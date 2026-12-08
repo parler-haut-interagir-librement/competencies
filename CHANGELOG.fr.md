@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=8338c6d540bac2ab6b5bef825679e8cf00468a18ac11ef6156df2b23cdedc952 -->
+<!-- phil-dev source-sha256=806110e5d495d9fe6f8b1d0e4972842a51a6f93a0d9ec5e64b244fbfb67e0b10 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -9,14 +9,26 @@ Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://k
 
 ## Non publié
 
-La prochaine version est la 0.1.1-alpha.
+La prochaine version est la 0.1.2-alpha.
+
+### Sécurité
+
+- Exige `phil/import-wizard` 0.2.0-alpha, qui borne les cellules d'un fichier entier et en lit les lignes une à la fois
+  ; les versions antérieures ne sont plus acceptées.
+
+### Modifié
+
+- Exige `phil/url` 0.1.6-alpha, publiée en même temps que cette version ; les versions antérieures ne sont plus
+  acceptées.
+
+## 0.1.1-alpha - 2026-12-01
 
 ### Sécurité
 
 - Exige `phil/url` 0.1.2-alpha, qui lit un chemin comme l'ouvre un navigateur, pour que `..` et ses encodages ne passent
   plus un préfixe permis ; les versions antérieures ne sont plus acceptées.
 
-## 0.1.0-alpha - 2026-11-28
+## 0.1.0-alpha - 2026-11-29
 
 ### Ajouté
 
