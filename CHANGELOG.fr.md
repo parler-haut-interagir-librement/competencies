@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=16fc257c7e31b9eb30252d2d7242e7e8644f4ba824c334322be491a54502f40a -->
+<!-- phil-dev source-sha256=a929e57d0fb69c398bf561e686e32a81a5ff25d8ec8dbcdb10f83f0d4cdc206c -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/competencies` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.5-alpha - 2026-12-26
+
+### Sécurité
+
+- Exige `phil/import-wizard` 0.3.2-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.1.4-alpha - 2026-12-18
 
